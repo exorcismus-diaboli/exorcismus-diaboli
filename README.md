@@ -1,6 +1,6 @@
 <div align="center">
 
-![Alt Tag](https://files.catbox.moe/5a2wzd.jpg)
+![Alt Tag](https://files.catbox.moe/nffwx1.jpeg)
 
 <div align="center">
 
